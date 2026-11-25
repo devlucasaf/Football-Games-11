@@ -146,7 +146,7 @@
     object-fit: cover;
 }
 
-/* --- GRUPO DE OPÇÕES (TAMANHO DA FONTE) --- */
+/* --- GRUPO DE OPÇÕES --- */
 .option-group {
     display: inline-flex;
     background: var(--bg-secondary);
@@ -176,7 +176,7 @@
     color: var(--text-on-primary);
 }
 
-/* --- INTERRUPTOR (SWITCH) --- */
+/* --- INTERRUPTOR --- */
 .switch {
     position: relative;
     display: inline-block;

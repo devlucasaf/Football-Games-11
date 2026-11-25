@@ -98,7 +98,6 @@
 
     // --- REGISTRA O RESULTADO DE UMA PARTIDA ---
     function registrarResultadoPartida(identificadorJogo, opcoes) {
-        // As opções antigas continuam aceitas pelos jogos durante a coordenação.
         const { venceu, indiceDistribuicao = opcoes.bucket, tamanho } = opcoes;
         const dados = obterEstatisticasJogo(identificadorJogo, tamanho);
 

@@ -67,7 +67,8 @@ Football-Games-11/
 │   │   │   ├── faq.html            # Página de Perguntas Frequentes
 │   │   │   ├── sobre.html          # Página institucional "Sobre"
 │   │   │   ├── privacidade.html    # Política de Privacidade
-│   │   │   └── licenca.html        # Página da licença (MIT)
+│   │   │   ├── licenca.html        # Página da licença (MIT)
+│   │   │   └── mapa-do-site.html   # Mapa do site com todas as páginas e minigames
 │   │   ├── scripts/
 │   │   │   ├── catalogo.js         # Catálogo dos minigames (espelho de data/games.json)
 │   │   │   ├── configuracoes.js    # Lógica da página de configurações
@@ -75,6 +76,7 @@ Football-Games-11/
 │   │   │   ├── formation.js        # Script para montar as formações do futebol
 │   │   │   ├── header.js           # Cabeçalho, menu e rodapé compartilhados
 │   │   │   ├── home.js             # Home: cards, filtros, destaques e perfil
+│   │   │   ├── mapa-do-site.js     # Monta o organograma do mapa do site
 │   │   │   ├── pagina-estatisticas.js # Página de estatísticas
 │   │   │   ├── perfil.js           # Nível, OVR, ranking e conquistas do jogador
 │   │   │   ├── script.js           # Tema, tutorial e utilitários globais

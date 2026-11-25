@@ -1084,5 +1084,20 @@ const traducciones = {
     "daily-complete": "¡Desafío del Día completado!",
     "daily-banner-sub": "La misma partida para todos hoy",
     "daily-done-win": "Ganado hoy",
-    "daily-done-loss": "Completado hoy"
+    "daily-done-loss": "Completado hoy",
+
+    "footer-sitemap": "Mapa del sitio",
+    "sitemap-badge": "Navegación",
+    "sitemap-title": "Mapa del sitio",
+    "sitemap-subtitle": "Todas las páginas y minijuegos de Football Games 11 en un solo lugar.",
+    "sitemap-info-title": "Institucional",
+    "sitemap-home-desc": "Página de inicio con los juegos destacados.",
+    "sitemap-games-desc": "Catálogo con todos los minijuegos.",
+    "sitemap-stats-desc": "Tu perfil, el ranking de minijuegos y los logros.",
+    "sitemap-settings-desc": "Personaliza tema, idioma y accesibilidad.",
+    "sitemap-about-desc": "Conoce el proyecto y sus recursos.",
+    "sitemap-faq-desc": "Respuestas a las dudas más comunes.",
+    "sitemap-privacy-desc": "Cómo se tratan tus datos.",
+    "sitemap-license-desc": "Términos de la licencia MIT.",
+    "sitemap-current": "Estás aquí."
 };

@@ -20,7 +20,8 @@ function obterRotas() {
         perguntasFrequentes: new URL(`${base}/pages/faq.html`).href,
         sobre: new URL(`${base}/pages/sobre.html`).href,
         privacidade: new URL(`${base}/pages/privacidade.html`).href,
-        licenca: new URL(`${base}/pages/licenca.html`).href
+        licenca: new URL(`${base}/pages/licenca.html`).href,
+        mapaDoSite: new URL(`${base}/pages/mapa-do-site.html`).href
     };
 }
 
@@ -371,6 +372,12 @@ function renderizarRodape() {
                             icone: "fa-scale-balanced", 
                             chave: "footer-license", 
                             texto: "Licença" 
+                        },
+                        { 
+                            href: rotas.mapaDoSite, 
+                            icone: "fa-sitemap", 
+                            chave: "footer-sitemap", 
+                            texto: "Mapa do site" 
                         }
                     ])}
                 </div>

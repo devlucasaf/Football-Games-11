@@ -1324,5 +1324,20 @@ const translations = {
     "daily-complete": "Daily Challenge complete!",
     "daily-banner-sub": "Same match for everyone today",
     "daily-done-win": "Won today",
-    "daily-done-loss": "Completed today"
+    "daily-done-loss": "Completed today",
+
+    "footer-sitemap": "Sitemap",
+    "sitemap-badge": "Navigation",
+    "sitemap-title": "Sitemap",
+    "sitemap-subtitle": "All Football Games 11 pages and minigames in one place.",
+    "sitemap-info-title": "Information",
+    "sitemap-home-desc": "Home page with the featured games.",
+    "sitemap-games-desc": "Catalog with every minigame.",
+    "sitemap-stats-desc": "Your profile, minigame ranking and achievements.",
+    "sitemap-settings-desc": "Customize theme, language and accessibility.",
+    "sitemap-about-desc": "Learn about the project and its features.",
+    "sitemap-faq-desc": "Answers to the most common questions.",
+    "sitemap-privacy-desc": "How your data is handled.",
+    "sitemap-license-desc": "MIT license terms.",
+    "sitemap-current": "You are here."
 };
