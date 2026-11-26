@@ -21,7 +21,8 @@ function obterRotas() {
         sobre: new URL(`${base}/pages/sobre.html`).href,
         privacidade: new URL(`${base}/pages/privacidade.html`).href,
         licenca: new URL(`${base}/pages/licenca.html`).href,
-        mapaDoSite: new URL(`${base}/pages/mapa-do-site.html`).href
+        mapaDoSite: new URL(`${base}/pages/mapa-do-site.html`).href,
+        sugestoes: new URL(`${base}/pages/sugestoes.html`).href
     };
 }
 
@@ -358,6 +359,12 @@ function renderizarRodape() {
                             icone: "fa-sliders", 
                             chave: "footer-settings", 
                             texto: "Configurações" 
+                        },
+                        { 
+                            href: rotas.sugestoes, 
+                            icone: "fa-comments", 
+                            chave: "footer-suggestions", 
+                            texto: "Sugestões" 
                         }
                     ])}
                     ${gerarColunaRodape("footer-col-legal", "Legal", [
@@ -384,7 +391,7 @@ function renderizarRodape() {
 
                 <div class="footer-bottom">
                     <p class="copyright" data-key="footer-copyright">© 2026 Football Games 11. Todos os direitos reservados.</p>
-                    <span class="footer-version">V 1.0.1</span>
+                    <span class="footer-version">V 1.0.2</span>
                 </div>
             </div>`;
 }
