@@ -384,7 +384,7 @@ function renderizarRodape() {
 
                 <div class="footer-bottom">
                     <p class="copyright" data-key="footer-copyright">© 2026 Football Games 11. Todos os direitos reservados.</p>
-                    <span class="footer-version">V 1.0.0</span>
+                    <span class="footer-version">V 1.0.1</span>
                 </div>
             </div>`;
 }
