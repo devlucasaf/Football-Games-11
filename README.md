@@ -68,7 +68,8 @@ Football-Games-11/
 │   │   │   ├── sobre.html          # Página institucional "Sobre"
 │   │   │   ├── privacidade.html    # Política de Privacidade
 │   │   │   ├── licenca.html        # Página da licença (MIT)
-│   │   │   └── mapa-do-site.html   # Mapa do site com todas as páginas e minigames
+│   │   │   ├── mapa-do-site.html   # Mapa do site com todas as páginas e minigames
+│   │   │   └── sugestoes.html      # Formulário de sugestões (enviado por email via FormSubmit)
 │   │   ├── scripts/
 │   │   │   ├── catalogo.js         # Catálogo dos minigames (espelho de data/games.json)
 │   │   │   ├── configuracoes.js    # Lógica da página de configurações
