@@ -1097,5 +1097,26 @@ const traductions = {
     "sitemap-faq-desc": "Réponses aux questions les plus fréquentes.",
     "sitemap-privacy-desc": "Comment tes données sont traitées.",
     "sitemap-license-desc": "Conditions de la licence MIT.",
-    "sitemap-current": "Tu es ici."
+    "sitemap-current": "Tu es ici.",
+    "sitemap-suggestions-desc": "Envoie des idées, des compliments ou signale des problèmes.",
+
+    "footer-suggestions": "Suggestions",
+    "suggest-badge": "Parle-nous",
+    "suggest-title": "Suggestions",
+    "suggest-subtitle": "Une idée de mini-jeu, un bug trouvé ou un compliment ? Envoie ton message !",
+    "suggest-form-title": "Envoie ta suggestion",
+    "suggest-required-hint": "Tous les champs sont obligatoires.",
+    "suggest-name": "Nom",
+    "suggest-name-placeholder": "Ton nom",
+    "suggest-email": "Email",
+    "suggest-email-placeholder": "toi@email.com",
+    "suggest-comment": "Commentaire",
+    "suggest-comment-placeholder": "Raconte ton idée, ta suggestion ou le problème rencontré...",
+    "suggest-send": "Envoyer la suggestion",
+    "suggest-sending": "Envoi...",
+    "suggest-error-required": "Ce champ est obligatoire.",
+    "suggest-error-email": "Saisis un email valide.",
+    "suggest-error-max": "Le commentaire peut contenir au maximum 500 caractères.",
+    "suggest-success": "Suggestion envoyée ! Merci d'aider à améliorer Football Games 11.",
+    "suggest-error-send": "Impossible d'envoyer pour le moment. Vérifie ta connexion et réessaie."
 };

@@ -1339,5 +1339,26 @@ const translations = {
     "sitemap-faq-desc": "Answers to the most common questions.",
     "sitemap-privacy-desc": "How your data is handled.",
     "sitemap-license-desc": "MIT license terms.",
-    "sitemap-current": "You are here."
+    "sitemap-current": "You are here.",
+    "sitemap-suggestions-desc": "Send ideas, compliments or report problems.",
+
+    "footer-suggestions": "Suggestions",
+    "suggest-badge": "Talk to us",
+    "suggest-title": "Suggestions",
+    "suggest-subtitle": "Have a minigame idea, found a bug or want to give a compliment? Send us a message!",
+    "suggest-form-title": "Send your suggestion",
+    "suggest-required-hint": "All fields are required.",
+    "suggest-name": "Name",
+    "suggest-name-placeholder": "Your name",
+    "suggest-email": "Email",
+    "suggest-email-placeholder": "you@email.com",
+    "suggest-comment": "Comment",
+    "suggest-comment-placeholder": "Tell us your idea, suggestion or the problem you found...",
+    "suggest-send": "Send suggestion",
+    "suggest-sending": "Sending...",
+    "suggest-error-required": "This field is required.",
+    "suggest-error-email": "Enter a valid email.",
+    "suggest-error-max": "The comment can have at most 500 characters.",
+    "suggest-success": "Suggestion sent! Thanks for helping improve Football Games 11.",
+    "suggest-error-send": "Could not send right now. Check your connection and try again."
 };

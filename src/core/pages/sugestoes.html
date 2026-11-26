@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sugestões | Football Games 11</title>
+        <meta name="description" content="Envie ideias, elogios ou relate problemas do Football Games 11.">
+
+        <link rel="stylesheet" href="../styles/global.css">
+        <link rel="stylesheet" href="../styles/institucional.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+
+    <body>
+        <header class="main-header"></header>
+
+        <main class="sobre-page" id="conteudo">
+            <section class="sobre-hero">
+                <div class="container">
+                    <div class="sobre-hero-badge">
+                        <i class="fas fa-comments" aria-hidden="true"></i>
+                        <span data-key="suggest-badge">Fale com a gente</span>
+                    </div>
+                    <h1 class="sobre-hero-title" data-key="suggest-title">Sugestões</h1>
+                    <p class="sobre-hero-subtitle" data-key="suggest-subtitle">
+                        Tem uma ideia de minigame, encontrou um erro ou quer elogiar? Envie sua mensagem!
+                    </p>
+                </div>
+            </section>
+
+            <div class="container">
+                <section class="sobre-card sugestao-card" aria-labelledby="tituloFormularioSugestao">
+                    <div class="sobre-card-header">
+                        <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                        <h2 id="tituloFormularioSugestao" data-key="suggest-form-title">Envie sua sugestão</h2>
+                    </div>
+
+                    <form class="sugestao-form" id="formularioSugestao" novalidate>
+                        <p class="sugestao-aviso">
+                            <span class="sugestao-obrigatorio" aria-hidden="true">*</span>
+                            <span data-key="suggest-required-hint">Todos os campos são obrigatórios.</span>
+                        </p>
+
+                        <div class="sugestao-linha">
+                            <div class="sugestao-campo">
+                                <label for="campoNomeSugestao">
+                                    <span data-key="suggest-name">Nome</span>
+                                    <span class="sugestao-obrigatorio" aria-hidden="true">*</span>
+                                </label>
+                                <input
+                                    type="text"
+                                    id="campoNomeSugestao"
+                                    name="nome"
+                                    class="sugestao-input"
+                                    maxlength="80"
+                                    autocomplete="name"
+                                    placeholder="Seu nome"
+                                    data-key="suggest-name-placeholder"
+                                    aria-describedby="erroNomeSugestao"
+                                    required
+                                >
+                                <p class="sugestao-erro" id="erroNomeSugestao" hidden></p>
+                            </div>
+
+                            <div class="sugestao-campo">
+                                <label for="campoEmailSugestao">
+                                    <span data-key="suggest-email">Email</span>
+                                    <span class="sugestao-obrigatorio" aria-hidden="true">*</span>
+                                </label>
+                                <input
+                                    type="email"
+                                    id="campoEmailSugestao"
+                                    name="email"
+                                    class="sugestao-input"
+                                    maxlength="120"
+                                    autocomplete="email"
+                                    placeholder="voce@email.com"
+                                    data-key="suggest-email-placeholder"
+                                    aria-describedby="erroEmailSugestao"
+                                    required
+                                >
+                                <p class="sugestao-erro" id="erroEmailSugestao" hidden></p>
+                            </div>
+                        </div>
+
+                        <div class="sugestao-campo">
+                            <label for="campoComentarioSugestao">
+                                <span data-key="suggest-comment">Comentário</span>
+                                <span class="sugestao-obrigatorio" aria-hidden="true">*</span>
+                            </label>
+                            <textarea
+                                id="campoComentarioSugestao"
+                                name="comentario"
+                                class="sugestao-input sugestao-textarea"
+                                rows="6"
+                                maxlength="500"
+                                placeholder="Conte sua ideia, sugestão ou o problema encontrado..."
+                                data-key="suggest-comment-placeholder"
+                                aria-describedby="contadorComentarioSugestao erroComentarioSugestao"
+                                required
+                            ></textarea>
+                            <div class="sugestao-rodape-campo">
+                                <p class="sugestao-erro" id="erroComentarioSugestao" hidden></p>
+                                <span class="sugestao-contador" id="contadorComentarioSugestao">0/500</span>
+                            </div>
+                        </div>
+
+                        <!-- --- CAMPO ARMADILHA CONTRA SPAM --- -->
+                        <div class="sugestao-armadilha" aria-hidden="true">
+                            <label for="campoArmadilhaSugestao">Não preencha este campo</label>
+                            <input 
+                                type="text" 
+                                id="campoArmadilhaSugestao" 
+                                name="_honey" 
+                                tabindex="-1" 
+                                autocomplete="off"
+                            >
+                        </div>
+
+                        <div class="sugestao-status" id="statusSugestao" role="status" hidden></div>
+
+                        <div class="sugestao-acoes">
+                            <button type="submit" class="btn" id="btnEnviarSugestao">
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                <span id="rotuloEnviarSugestao" data-key="suggest-send">Enviar sugestão</span>
+                            </button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </main>
+
+        <footer class="main-footer"></footer>
+
+        <script src="../scripts/traducao.js"></script>
+        <script src="../scripts/sugestoes.js"></script>
+    </body>
+</html>

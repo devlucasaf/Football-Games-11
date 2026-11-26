@@ -78,6 +78,13 @@
                 chaveDescricao: "sitemap-faq-desc" 
             },
             { 
+                titulo: "Sugestões", 
+                chave: "footer-suggestions", 
+                href: "sugestoes.html", 
+                descricao: "Envie ideias, elogios ou relate problemas.", 
+                chaveDescricao: "sitemap-suggestions-desc" 
+            },
+            { 
                 titulo: "Mapa do site", 
                 chave: "sitemap-title", 
                 href: "mapa-do-site.html", 
