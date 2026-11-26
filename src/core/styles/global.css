@@ -1578,6 +1578,24 @@ html[data-reduce-motion="true"] *::after {
     background: var(--brand-400);
 }
 
+/* --- DROPDOWNS DE SUGESTÕES --- */
+html[data-theme="dark"] :is(
+    .suggestion-item,
+    .sugestao-item,
+    .autocomplete-item,
+    .autocomplete-list li,
+    .taca-sugestao,
+    .semrepetir-sugestao,
+    .rara-sugestao
+):is(:hover, .active, .ativo, .ativa, .selecionado, .selecionada, .highlighted) {
+    background: rgba(92, 185, 122, 0.2);
+    color: #ffffff;
+}
+
+html[data-theme="dark"] :is(.suggestion-item, .sugestao-item, .autocomplete-item, .autocomplete-list li) .highlight {
+    color: var(--accent-light-green);
+}
+
 /* --- ANIMAÇÕES --- */
 @keyframes fadeIn {
     from {
