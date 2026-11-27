@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tabela Final | Football Games 11</title>
+        <link rel="stylesheet" href="../../core/styles/global.css">
+        <link rel="stylesheet" href="styles/football-tabela-final.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="tutorial-overlay" id="sobreposicaoTutorial" data-game="football-tabela-final">
+            <div class="tutorial-box">
+                <div class="tutorial-header">
+                    <i class="fas fa-table-list"></i>
+                    <h2 data-key="tf-tutorial-title">Como jogar Tabela Final</h2>
+                    <p data-key="tf-tutorial-subtitle">Remonte o top 6 de campeonatos históricos!</p>
+                </div>
+
+                <ul class="tutorial-steps">
+                    <li><span class="tutorial-step-number">1</span><span data-key="tf-tutorial-step1"> Os 6 primeiros colocados de um campeonato aparecem embaralhados.</span></li>
+                    <li><span class="tutorial-step-number">2</span><span data-key="tf-tutorial-step2"> Arraste os times ou use as setas para colocá-los na ordem da classificação final.</span></li>
+                    <li><span class="tutorial-step-number">3</span><span data-key="tf-tutorial-step3"> Ao conferir: verde = posição certa (fica travado), amarelo = a uma posição da certa, cinza = longe. A seta mostra se o time deve subir ou descer.</span></li>
+                    <li><span class="tutorial-step-number">4</span><span data-key="tf-tutorial-step4"> Você tem 4 tentativas. No final, veja a tabela oficial com os pontos!</span></li>
+                </ul>
+
+                <div class="tutorial-footer">
+                    <button class="btn-tutorial-start" id="btnIniciarJogoTutorial">
+                        <i class="fas fa-play"></i> 
+                        <span data-key="tf-tutorial-play">Jogar</span>
+                    </button>
+                    <button class="tutorial-skip" id="btnOcultarTutorial" data-key="tf-tutorial-skip">Não mostrar novamente</button>
+                </div>
+            </div>
+        </div>
+
+        <header class="main-header"></header>
+
+        <main class="tf-container">
+            <div class="container">
+                <section class="tf-area hidden" id="areaJogo">
+                    <div class="tf-cabecalho">
+                        <p class="tf-sobretitulo">
+                            <i class="fas fa-table-list" aria-hidden="true"></i>
+                            <span data-key="tf-final-standings">Classificação final · Top 6</span>
+                        </p>
+                        <h1 class="tf-campeonato" id="rotuloCampeonato"></h1>
+                        <p class="tf-tentativas">
+                            <span data-key="tf-attempt">Tentativa</span>
+                            <strong id="contadorTentativa">1/4</strong>
+                        </p>
+                    </div>
+
+                    <p class="tf-mensagem" id="mensagemRodada"></p>
+
+                    <ol class="tf-tabela" id="listaTabela"></ol>
+
+                    <div class="tf-legenda" aria-hidden="true">
+                        <span><span class="tf-quadrado fb-certo"></span> <span data-key="tf-legend-right">Posição certa</span></span>
+                        <span><span class="tf-quadrado fb-perto"></span> <span data-key="tf-legend-close">A 1 posição</span></span>
+                        <span><span class="tf-quadrado fb-longe"></span> <span data-key="tf-legend-far">Longe</span></span>
+                    </div>
+
+                    <div class="tf-historico" id="historicoTentativas" aria-label="Tentativas anteriores"></div>
+
+                    <div class="final-actions">
+                        <button type="button" class="btn-next" id="btnConferir">
+                            <i class="fas fa-check-double" aria-hidden="true"></i>
+                            <span data-key="tf-check">Conferir tabela</span>
+                        </button>
+                        <button type="button" class="btn-home" id="btnDesistir">
+                            <i class="fas fa-flag" aria-hidden="true"></i>
+                            <span data-key="tf-give-up">Desistir</span>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="round-result hidden" id="resultadoFinal">
+                    <div class="round-icon" id="iconeResultado"></div>
+                    <p class="round-text" id="textoResultado"></p>
+                    <p class="round-answer" id="resumoResultado"></p>
+
+                    <ol class="tf-oficial" id="tabelaOficial"></ol>
+
+                    <div class="tf-historico tf-historico--final" id="historicoFinal"></div>
+
+                    <aside class="tf-curiosidade">
+                        <span class="tf-curiosidade-rotulo">
+                            <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                            <span data-key="tf-did-you-know">Você sabia?</span>
+                        </span>
+                        <p id="textoCuriosidade"></p>
+                    </aside>
+
+                    <div class="final-actions">
+                        <button type="button" class="btn-next" id="btnNovaTabela">
+                            <i class="fas fa-shuffle" aria-hidden="true"></i>
+                            <span data-key="tf-new-table">Nova tabela</span>
+                        </button>
+                        <button type="button" class="btn-home" id="btnVoltarPaginaInicial">
+                            <i class="fas fa-home" aria-hidden="true"></i>
+                            <span data-key="tf-home">Menu Principal</span>
+                        </button>
+                    </div>
+                </section>
+
+                <div class="sr-only" id="anuncioLeitorTela" aria-live="assertive"></div>
+            </div>
+        </main>
+
+        <footer class="main-footer"></footer>
+
+        <script src="../../core/scripts/traducao.js"></script>
+        <script type="module" src="scripts/main.js"></script>
+    </body>
+</html>

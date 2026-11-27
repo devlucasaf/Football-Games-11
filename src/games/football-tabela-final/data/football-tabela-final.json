@@ -1,0 +1,173 @@
+{
+    "_comentario": "Classificações finais (top 6) usadas no Football Tabela Final. A ordem da lista 'times' é a classificação oficial; os pontos são exibidos apenas no fim da partida.",
+    "tabelas": [
+        {
+            "id": "brasileirao-2019",
+            "campeonato": "Brasileirão",
+            "temporada": "2019",
+            "curiosidade": "O Flamengo de Jorge Jesus somou 90 pontos, recorde dos pontos corridos com 20 clubes.",
+            "times": [
+                { "nome": "Flamengo", "pontos": 90 },
+                { "nome": "Santos", "pontos": 74 },
+                { "nome": "Palmeiras", "pontos": 74 },
+                { "nome": "Grêmio", "pontos": 65 },
+                { "nome": "Athletico-PR", "pontos": 64 },
+                { "nome": "São Paulo", "pontos": 63 }
+            ]
+        },
+        {
+            "id": "brasileirao-2022",
+            "campeonato": "Brasileirão",
+            "temporada": "2022",
+            "curiosidade": "Foi o primeiro Brasileirão de Abel Ferreira no comando do Palmeiras.",
+            "times": [
+                { "nome": "Palmeiras", "pontos": 81 },
+                { "nome": "Internacional", "pontos": 73 },
+                { "nome": "Fluminense", "pontos": 70 },
+                { "nome": "Corinthians", "pontos": 65 },
+                { "nome": "Flamengo", "pontos": 62 },
+                { "nome": "Athletico-PR", "pontos": 58 }
+            ]
+        },
+        {
+            "id": "brasileirao-2023",
+            "campeonato": "Brasileirão",
+            "temporada": "2023",
+            "curiosidade": "O Botafogo chegou a abrir 13 pontos de vantagem na liderança e terminou fora do G-4.",
+            "times": [
+                { "nome": "Palmeiras", "pontos": 70 },
+                { "nome": "Grêmio", "pontos": 68 },
+                { "nome": "Atlético-MG", "pontos": 66 },
+                { "nome": "Flamengo", "pontos": 66 },
+                { "nome": "Botafogo", "pontos": 64 },
+                { "nome": "Red Bull Bragantino", "pontos": 62 }
+            ]
+        },
+        {
+            "id": "brasileirao-2024",
+            "campeonato": "Brasileirão",
+            "temporada": "2024",
+            "curiosidade": "O Botafogo conquistou o Brasileirão e a Libertadores no mesmo ano.",
+            "times": [
+                { "nome": "Botafogo", "pontos": 79 },
+                { "nome": "Palmeiras", "pontos": 73 },
+                { "nome": "Flamengo", "pontos": 70 },
+                { "nome": "Fortaleza", "pontos": 68 },
+                { "nome": "Internacional", "pontos": 65 },
+                { "nome": "São Paulo", "pontos": 59 }
+            ]
+        },
+        {
+            "id": "premier-2003-04",
+            "campeonato": "Premier League",
+            "temporada": "2003-04",
+            "curiosidade": "Os \"Invencíveis\" do Arsenal terminaram a liga sem nenhuma derrota.",
+            "times": [
+                { "nome": "Arsenal", "pontos": 90 },
+                { "nome": "Chelsea", "pontos": 79 },
+                { "nome": "Manchester United", "pontos": 75 },
+                { "nome": "Liverpool", "pontos": 60 },
+                { "nome": "Newcastle", "pontos": 56 },
+                { "nome": "Aston Villa", "pontos": 56 }
+            ]
+        },
+        {
+            "id": "premier-2011-12",
+            "campeonato": "Premier League",
+            "temporada": "2011-12",
+            "curiosidade": "O City foi campeão no saldo de gols, com o gol de Agüero nos acréscimos da última rodada.",
+            "times": [
+                { "nome": "Manchester City", "pontos": 89 },
+                { "nome": "Manchester United", "pontos": 89 },
+                { "nome": "Arsenal", "pontos": 70 },
+                { "nome": "Tottenham", "pontos": 69 },
+                { "nome": "Newcastle", "pontos": 65 },
+                { "nome": "Chelsea", "pontos": 64 }
+            ]
+        },
+        {
+            "id": "premier-2015-16",
+            "campeonato": "Premier League",
+            "temporada": "2015-16",
+            "curiosidade": "O Leicester começou a temporada cotado a 5000 para 1 nas casas de apostas.",
+            "times": [
+                { "nome": "Leicester City", "pontos": 81 },
+                { "nome": "Arsenal", "pontos": 71 },
+                { "nome": "Tottenham", "pontos": 70 },
+                { "nome": "Manchester City", "pontos": 66 },
+                { "nome": "Manchester United", "pontos": 66 },
+                { "nome": "Southampton", "pontos": 63 }
+            ]
+        },
+        {
+            "id": "premier-2017-18",
+            "campeonato": "Premier League",
+            "temporada": "2017-18",
+            "curiosidade": "O City de Guardiola foi o primeiro time a somar 100 pontos na Premier League.",
+            "times": [
+                { "nome": "Manchester City", "pontos": 100 },
+                { "nome": "Manchester United", "pontos": 81 },
+                { "nome": "Tottenham", "pontos": 77 },
+                { "nome": "Liverpool", "pontos": 75 },
+                { "nome": "Chelsea", "pontos": 70 },
+                { "nome": "Arsenal", "pontos": 63 }
+            ]
+        },
+        {
+            "id": "laliga-2012-13",
+            "campeonato": "La Liga",
+            "temporada": "2012-13",
+            "curiosidade": "O Barcelona de Tito Vilanova igualou os 100 pontos do Real Madrid da temporada anterior.",
+            "times": [
+                { "nome": "Barcelona", "pontos": 100 },
+                { "nome": "Real Madrid", "pontos": 85 },
+                { "nome": "Atlético de Madrid", "pontos": 76 },
+                { "nome": "Real Sociedad", "pontos": 66 },
+                { "nome": "Valencia", "pontos": 65 },
+                { "nome": "Málaga", "pontos": 57 }
+            ]
+        },
+        {
+            "id": "laliga-2013-14",
+            "campeonato": "La Liga",
+            "temporada": "2013-14",
+            "curiosidade": "O Atlético de Simeone confirmou o título com um empate no Camp Nou, na última rodada.",
+            "times": [
+                { "nome": "Atlético de Madrid", "pontos": 90 },
+                { "nome": "Barcelona", "pontos": 87 },
+                { "nome": "Real Madrid", "pontos": 87 },
+                { "nome": "Athletic Bilbao", "pontos": 70 },
+                { "nome": "Sevilla", "pontos": 63 },
+                { "nome": "Villarreal", "pontos": 59 }
+            ]
+        },
+        {
+            "id": "seriea-2023-24",
+            "campeonato": "Serie A",
+            "temporada": "2023-24",
+            "curiosidade": "A Inter garantiu o 20º scudetto, a \"segunda estrela\", vencendo o clássico contra o Milan.",
+            "times": [
+                { "nome": "Inter de Milão", "pontos": 94 },
+                { "nome": "Milan", "pontos": 75 },
+                { "nome": "Juventus", "pontos": 71 },
+                { "nome": "Atalanta", "pontos": 69 },
+                { "nome": "Bologna", "pontos": 68 },
+                { "nome": "Roma", "pontos": 63 }
+            ]
+        },
+        {
+            "id": "bundesliga-2023-24",
+            "campeonato": "Bundesliga",
+            "temporada": "2023-24",
+            "curiosidade": "O Leverkusen de Xabi Alonso foi campeão invicto e encerrou a sequência de 11 títulos do Bayern.",
+            "times": [
+                { "nome": "Bayer Leverkusen", "pontos": 90 },
+                { "nome": "Stuttgart", "pontos": 73 },
+                { "nome": "Bayern de Munique", "pontos": 72 },
+                { "nome": "RB Leipzig", "pontos": 65 },
+                { "nome": "Borussia Dortmund", "pontos": 63 },
+                { "nome": "Eintracht Frankfurt", "pontos": 47 }
+            ]
+        }
+    ]
+}
