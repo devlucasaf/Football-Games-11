@@ -276,6 +276,26 @@
             "dificuldade": true 
         },
         { 
+            "id": "football-mais-ou-menos", 
+            "tituloKey": "football-mais-ou-menos-title", 
+            "descKey": "football-mais-ou-menos-desc", 
+            "icone": "fa-arrows-up-down", 
+            "categoria": "conhecimento", 
+            "pagina": "src/games/football-mais-ou-menos/football-mais-ou-menos.html", 
+            "estatisticas": true, 
+            "dificuldade": false 
+        },
+        { 
+            "id": "football-tabela-final", 
+            "tituloKey": "football-tabela-final-title", 
+            "descKey": "football-tabela-final-desc", 
+            "icone": "fa-table-list", 
+            "categoria": "ordenacao", 
+            "pagina": "src/games/football-tabela-final/football-tabela-final.html", 
+            "estatisticas": true, 
+            "dificuldade": false 
+        },
+        { 
             "id": "football-detetive", 
             "tituloKey": "football-detetive-title", 
             "descKey": "football-detetive-desc", 

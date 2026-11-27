@@ -281,6 +281,26 @@
             estatisticas: true 
         },
         { 
+            id: "football-mais-ou-menos", 
+            tituloKey: "football-mais-ou-menos-title", 
+            titulo: "Mais ou Menos", 
+            descKey: "football-mais-ou-menos-desc", 
+            desc: "Quem tem mais? Acerte em sequência e bata seu recorde!", 
+            icone: "fa-arrows-up-down", 
+            categoria: "conhecimento", 
+            estatisticas: true 
+        },
+        { 
+            id: "football-tabela-final", 
+            tituloKey: "football-tabela-final-title", 
+            titulo: "Tabela Final", 
+            descKey: "football-tabela-final-desc", 
+            desc: "Reordene a classificação final de campeonatos históricos!", 
+            icone: "fa-table-list", 
+            categoria: "ordenacao", 
+            estatisticas: true 
+        },
+        { 
             id: "football-detetive", 
             tituloKey: "football-detetive-title", 
             titulo: "Detetive", 

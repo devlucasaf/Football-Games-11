@@ -50,6 +50,8 @@ A proposta é reunir em um único site diversos jogos inspirados em plataformas 
 | 27 | **Football 30 segundos** | Cite o máximo de jogadores que conseguir em 30 segundos |
 | 28 | **Football Adivinha o Clube** | Adivinhe o clube por pistas |
 | 29 | **Football Memória** | Encontre pares de cartas: jogador e nacionalidade, clube e estádio, seleção e escudo |
+| 30 | **Football Mais ou Menos** | Diga se o próximo tem mais ou menos (estádios, fundação, gols) e bata seu recorde de sequência |
+| 31 | **Football Tabela Final** | Reordene o top 6 final de campeonatos históricos com dicas por cores |
 
 ---
 
@@ -117,6 +119,7 @@ Football-Games-11/
 │       ├── football-leilao/
 │       ├── football-legends/
 │       ├── football-linha-do-tempo/
+│       ├── football-mais-ou-menos/
 │       ├── football-memoria/
 │       ├── football-multiplica/
 │       ├── football-numeros/
@@ -125,6 +128,7 @@ Football-Games-11/
 │       ├── football-quiz/
 │       ├── football-resposta-rara/
 │       ├── football-sem-repetir/
+│       ├── football-tabela-final/
 │       ├── football-termo/
 │       ├── football-top10/
 │       ├── football-transferencias/

@@ -588,6 +588,10 @@ const traducciones = {
     // Game: Memoria
     "football-memoria-title": "Memoria",
     "football-memoria-desc": "¡Encuentra las parejas: jugador y país, club y estadio, selección y escudo!",
+    "football-mais-ou-menos-title": "Más o Menos",
+    "football-mais-ou-menos-desc": "¿Quién tiene más? ¡Acierta seguido y supera tu récord!",
+    "football-tabela-final-title": "Tabla Final",
+    "football-tabela-final-desc": "¡Reordena la clasificación final de campeonatos históricos!",
     "memoria-tutorial-title": "Cómo jugar Memoria",
     "memoria-tutorial-subtitle": "¡Encuentra las parejas de cartas del fútbol!",
     "memoria-tutorial-step1": " Elige un tema: jugador y nacionalidad, club y estadio o selección y escudo.",
