@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mais ou Menos | Football Games 11</title>
+        <link rel="stylesheet" href="../../core/styles/global.css">
+        <link rel="stylesheet" href="styles/football-mais-ou-menos.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="tutorial-overlay" id="sobreposicaoTutorial" data-game="football-mais-ou-menos">
+            <div class="tutorial-box">
+                <div class="tutorial-header">
+                    <i class="fas fa-arrows-up-down"></i>
+                    <h2 data-key="mom-tutorial-title">Como jogar Mais ou Menos</h2>
+                    <p data-key="mom-tutorial-subtitle">Quem tem mais? Acerte em sequência!</p>
+                </div>
+
+                <ul class="tutorial-steps">
+                    <li><span class="tutorial-step-number">1</span><span data-key="mom-tutorial-step1"> Escolha um tema: capacidade de estádios, ano de fundação dos clubes ou gols pela seleção.</span></li>
+                    <li><span class="tutorial-step-number">2</span><span data-key="mom-tutorial-step2"> A carta da esquerda mostra o valor. Diga se a da direita tem mais ou menos.</span></li>
+                    <li><span class="tutorial-step-number">3</span><span data-key="mom-tutorial-step3"> Acertou? A carta da direita passa para a esquerda e a sequência continua. Errou, acabou!</span></li>
+                    <li><span class="tutorial-step-number">4</span><span data-key="mom-tutorial-step4"> Faça 10 acertos seguidos para vencer e tente bater seu recorde. Dica: use as setas ↑ e ↓ do teclado.</span></li>
+                </ul>
+
+                <div class="tutorial-footer">
+                    <button class="btn-tutorial-start" id="btnIniciarJogoTutorial">
+                        <i class="fas fa-play"></i> 
+                        <span data-key="mom-tutorial-play">Jogar</span>
+                    </button>
+                    <button class="tutorial-skip" id="btnOcultarTutorial" data-key="mom-tutorial-skip">Não mostrar novamente</button>
+                </div>
+            </div>
+        </div>
+
+        <header class="main-header"></header>
+
+        <main class="mom-container">
+            <div class="container">
+                <section class="mom-configuracao" id="painelConfiguracao" aria-labelledby="tituloConfiguracao">
+                    <h1 class="mom-titulo" id="tituloConfiguracao">
+                        <i class="fas fa-arrows-up-down" aria-hidden="true"></i>
+                        <span data-key="mom-setup-title">Mais ou Menos</span>
+                    </h1>
+                    <p class="mom-subtitulo" data-key="mom-setup-subtitle">Escolha o tema e acerte o máximo de comparações seguidas.</p>
+
+                    <div class="mom-opcoes" role="group" aria-label="Tema">
+                        <button type="button" class="mom-opcao" data-valor="estadios">
+                            <i class="fas fa-location-dot" aria-hidden="true"></i>
+                            <span class="mom-opcao-nome">Capacidade de estádios</span>
+                            <span class="mom-opcao-recorde"></span>
+                        </button>
+                        <button type="button" class="mom-opcao" data-valor="fundacao">
+                            <i class="fas fa-landmark" aria-hidden="true"></i>
+                            <span class="mom-opcao-nome">Ano de fundação dos clubes</span>
+                            <span class="mom-opcao-recorde"></span>
+                        </button>
+                        <button type="button" class="mom-opcao" data-valor="gols">
+                            <i class="fas fa-futbol" aria-hidden="true"></i>
+                            <span class="mom-opcao-nome">Gols pela seleção</span>
+                            <span class="mom-opcao-recorde"></span>
+                        </button>
+                        <button type="button" class="mom-opcao" data-valor="misto">
+                            <i class="fas fa-shuffle" aria-hidden="true"></i>
+                            <span class="mom-opcao-nome">Misturado</span>
+                            <span class="mom-opcao-recorde"></span>
+                        </button>
+                    </div>
+
+                    <button type="button" class="btn-next mom-comecar" id="btnComecarPartida">
+                        <i class="fas fa-play" aria-hidden="true"></i>
+                        <span data-key="mom-start">Começar partida</span>
+                    </button>
+                </section>
+
+                <section class="mom-area hidden" id="areaJogo">
+                    <p class="mom-rotulo-tema" id="rotuloTema"></p>
+
+                    <div class="mom-painel">
+                        <div class="mom-indicador">
+                            <i class="fas fa-fire" aria-hidden="true"></i>
+                            <span data-key="mom-streak">Sequência</span>:
+                            <strong id="contadorSequencia">0</strong>
+                        </div>
+                        <div class="mom-indicador">
+                            <i class="fas fa-crown" aria-hidden="true"></i>
+                            <span data-key="mom-record">Recorde</span>:
+                            <strong id="contadorRecorde">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="mom-meta">
+                        <div class="mom-barra" aria-hidden="true">
+                            <div class="mom-barra-preenchimento" id="preenchimentoMeta"></div>
+                        </div>
+                        <span class="mom-meta-rotulo" id="rotuloMeta"></span>
+                    </div>
+
+                    <div class="mom-duelo" id="dueloCartas">
+                        <article class="mom-carta" id="cartaA">
+                            <span class="mom-carta-icone" aria-hidden="true">
+                                <i class="fas fa-location-dot" id="iconeA"></i>
+                            </span>
+                            <h2 class="mom-carta-nome" id="nomeA"></h2>
+                            <p class="mom-carta-detalhe" id="detalheA"></p>
+                            <p class="mom-carta-valor" id="valorA"></p>
+                        </article>
+
+                        <span class="mom-vs" aria-hidden="true">VS</span>
+
+                        <article class="mom-carta mom-carta--pergunta" id="cartaB">
+                            <span class="mom-carta-icone" aria-hidden="true">
+                                <i class="fas fa-location-dot" id="iconeB"></i>
+                            </span>
+                            <h2 class="mom-carta-nome" id="nomeB"></h2>
+                            <p class="mom-carta-detalhe" id="detalheB"></p>
+                            <p class="mom-carta-antes" id="antesB"></p>
+
+                            <div class="mom-escolhas" id="escolhasB">
+                                <button type="button" class="mom-escolha mom-escolha--mais" id="btnMais" aria-keyshortcuts="ArrowUp">
+                                    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+                                    <span id="rotuloMais">Maior</span>
+                                </button>
+                                <button type="button" class="mom-escolha mom-escolha--menos" id="btnMenos" aria-keyshortcuts="ArrowDown">
+                                    <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                                    <span id="rotuloMenos">Menor</span>
+                                </button>
+                            </div>
+
+                            <p class="mom-carta-valor hidden" id="valorB"></p>
+                            <p class="mom-carta-depois" id="depoisB"></p>
+                        </article>
+                    </div>
+
+                    <div class="final-actions">
+                        <button type="button" class="btn-home" id="btnMudarTema">
+                            <i class="fas fa-sliders" aria-hidden="true"></i>
+                            <span data-key="mom-change-theme">Mudar tema</span>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="round-result hidden" id="resultadoFinal">
+                    <div class="round-icon" id="iconeResultado"></div>
+                    <p class="round-text" id="textoResultado"></p>
+                    <p class="mom-selo-recorde hidden" id="seloRecorde">
+                        <i class="fas fa-crown" aria-hidden="true"></i>
+                        <span data-key="mom-new-record">Novo recorde!</span>
+                    </p>
+                    <p class="round-answer" id="resumoResultado"></p>
+                    <p class="mom-ultima-comparacao" id="ultimaComparacao"></p>
+
+                    <div class="final-actions">
+                        <button type="button" class="btn-next" id="btnJogarNovamente">
+                            <i class="fas fa-redo" aria-hidden="true"></i>
+                            <span data-key="mom-play-again">Jogar novamente</span>
+                        </button>
+                        <button type="button" class="btn-home" id="btnMudarTemaFinal">
+                            <i class="fas fa-sliders" aria-hidden="true"></i>
+                            <span data-key="mom-change-theme">Mudar tema</span>
+                        </button>
+                        <button type="button" class="btn-home" id="btnVoltarPaginaInicial">
+                            <i class="fas fa-home" aria-hidden="true"></i>
+                            <span data-key="mom-home">Menu Principal</span>
+                        </button>
+                    </div>
+                </section>
+
+                <div class="sr-only" id="anuncioLeitorTela" aria-live="assertive"></div>
+            </div>
+        </main>
+
+        <footer class="main-footer"></footer>
+
+        <script src="../../core/scripts/traducao.js"></script>
+        <script type="module" src="scripts/main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,586 @@
+.mom-container {
+    padding: var(--spacing-md) 0;
+    min-height: calc(100vh - 80px);
+    animation: fadeInUp 0.6s ease;
+}
+
+/* --- CONFIGURAÇÃO DA PARTIDA --- */
+.mom-configuracao {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: var(--spacing-lg);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+}
+
+.mom-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    margin-bottom: var(--spacing-xs);
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.mom-titulo i {
+    color: var(--primary-green);
+}
+
+.mom-subtitulo {
+    margin-bottom: var(--spacing-lg);
+    color: var(--text-secondary);
+}
+
+.mom-opcoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-xs);
+    margin-bottom: var(--spacing-md);
+}
+
+.mom-opcao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 0.9rem 0.8rem;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.mom-opcao i {
+    font-size: 1.4rem;
+    color: var(--primary-green);
+}
+
+.mom-opcao-nome {
+    font-family: var(--font-heading);
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.mom-opcao-recorde {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+.mom-opcao:hover {
+    border-color: var(--primary-green);
+    transform: translateY(-2px);
+}
+
+.mom-opcao.ativa {
+    border-color: var(--primary-green);
+    background: rgba(47, 144, 85, 0.12);
+    box-shadow: var(--shadow-glow);
+}
+
+.mom-opcao:focus-visible,
+.mom-escolha:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+}
+
+.mom-comecar {
+    margin-top: var(--spacing-sm);
+}
+
+/* --- PAINEL DA PARTIDA --- */
+.mom-area {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.mom-rotulo-tema {
+    margin-bottom: var(--spacing-xs);
+    text-align: center;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.mom-painel {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.mom-indicador {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    font-family: var(--font-heading);
+    font-size: clamp(0.85rem, 1.2vw, 0.95rem);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.mom-indicador i {
+    color: var(--primary-green);
+}
+
+.mom-indicador .fa-crown {
+    color: var(--accent-gold);
+}
+
+.mom-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin: var(--spacing-sm) 0 var(--spacing-md);
+}
+
+.mom-barra {
+    flex: 1;
+    height: 8px;
+    overflow: hidden;
+    border-radius: var(--radius-full);
+    background: var(--bg-secondary);
+}
+
+.mom-barra-preenchimento {
+    width: 0;
+    height: 100%;
+    background: var(--gradient-accent);
+    transition: width 0.5s ease;
+}
+
+.mom-meta-rotulo {
+    font-family: var(--font-heading);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+/* --- DUELO DE CARTAS --- */
+.mom-duelo {
+    --mom-cor-a: #1a5632;
+    --mom-cor-b: #2f9055;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: stretch;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+.mom-duelo[data-tema="estadios"] {
+    --mom-cor-a: #0f4c81;
+    --mom-cor-b: #2b7bc0;
+}
+
+.mom-duelo[data-tema="fundacao"] {
+    --mom-cor-a: #7c4a12;
+    --mom-cor-b: #b7791f;
+}
+
+.mom-duelo[data-tema="gols"] {
+    --mom-cor-a: #1a5632;
+    --mom-cor-b: #2f9055;
+}
+
+.mom-carta {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 300px;
+    padding: var(--spacing-lg) var(--spacing-md);
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(150deg, var(--mom-cor-a), var(--mom-cor-b));
+    box-shadow: var(--shadow-lg);
+    color: #ffffff;
+    text-align: center;
+    transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.mom-carta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.16), transparent 55%);
+    pointer-events: none;
+}
+
+.mom-carta--pergunta {
+    background: linear-gradient(150deg, var(--mom-cor-b), var(--mom-cor-a));
+}
+
+.mom-carta.entrando {
+    animation: momEntrada 0.4s ease;
+}
+
+.mom-carta-icone {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: var(--spacing-xs);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    font-size: 1.5rem;
+}
+
+.mom-carta-nome {
+    font-family: var(--font-heading);
+    font-size: clamp(1.15rem, 2.4vw, 1.55rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.mom-carta-detalhe {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.mom-carta-antes,
+.mom-carta-depois {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.mom-carta-antes {
+    margin-top: var(--spacing-xs);
+}
+
+.mom-carta-valor {
+    margin-top: var(--spacing-xs);
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--accent-lime);
+    font-variant-numeric: tabular-nums;
+}
+
+/* --- BOTÕES MAIS / MENOS --- */
+.mom-escolhas {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    width: min(220px, 100%);
+    margin: var(--spacing-xs) 0;
+}
+
+.mom-escolha {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    padding: 0.75rem 1rem;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.mom-escolha:hover:not(:disabled) {
+    background: #ffffff;
+    color: var(--mom-cor-a);
+    transform: translateY(-2px);
+}
+
+.mom-escolha:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* --- RESULTADO DA RODADA --- */
+.mom-carta.acertou {
+    box-shadow: 0 0 0 4px var(--accent-lime), var(--shadow-lg);
+}
+
+.mom-carta.errou {
+    box-shadow: 0 0 0 4px var(--accent-red), var(--shadow-lg);
+    animation: momErro 0.4s ease;
+}
+
+.mom-carta.acertou::after,
+.mom-carta.errou::after {
+    position: absolute;
+    top: var(--spacing-sm);
+    right: var(--spacing-sm);
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 1rem;
+}
+
+.mom-carta.acertou::after {
+    content: "\f00c";
+    background: var(--accent-lime);
+    color: var(--accent-lime-ink, #0b2618);
+}
+
+.mom-carta.errou::after {
+    content: "\f00d";
+    background: var(--accent-red);
+    color: #ffffff;
+}
+
+.mom-vs {
+    align-self: center;
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    box-shadow: var(--shadow-md);
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+/* --- TELA FINAL --- */
+.round-result {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-lg);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+    animation: fadeInUp 0.4s ease;
+}
+
+.round-icon {
+    margin-bottom: var(--spacing-sm);
+    font-size: 3rem;
+}
+
+.round-icon.correct {
+    color: var(--accent-gold);
+}
+
+.round-icon.wrong {
+    color: var(--accent-red);
+}
+
+.round-text {
+    margin-bottom: var(--spacing-xs);
+    font-family: var(--font-heading);
+    font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.mom-selo-recorde {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: var(--spacing-xs);
+    padding: 0.3rem 0.9rem;
+    border-radius: var(--radius-full);
+    background: rgba(212, 175, 55, 0.15);
+    color: var(--accent-gold);
+    font-family: var(--font-heading);
+    font-weight: 800;
+    animation: momPulso 1.2s ease 2;
+}
+
+.round-answer {
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-secondary);
+}
+
+.mom-ultima-comparacao {
+    margin-bottom: var(--spacing-lg);
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+/* --- BOTÕES DE AÇÃO --- */
+.final-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.btn-next,
+.btn-home {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: 0.8rem 1.8rem;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.btn-next {
+    background: var(--gradient-primary);
+    color: #ffffff;
+    box-shadow: 0 4px 16px rgba(26, 86, 50, 0.25);
+}
+
+.btn-next:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 24px rgba(26, 86, 50, 0.35);
+}
+
+.btn-home {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.btn-home:hover {
+    border-color: var(--primary-green);
+    color: var(--primary-green);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+/* --- ANIMAÇÕES --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes momEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes momErro {
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-6px);
+    }
+
+    75% {
+        transform: translateX(6px);
+    }
+}
+
+@keyframes momPulso {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+/* --- TEMA ESCURO --- */
+[data-theme="dark"] .mom-opcao {
+    background: var(--bg-elevated);
+}
+
+[data-theme="dark"] .mom-opcao.ativa {
+    background: rgba(111, 207, 142, 0.12);
+}
+
+[data-theme="dark"] .btn-home:hover {
+    color: var(--accent-light-green);
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 640px) {
+    .mom-container {
+        padding: var(--spacing-sm) 0;
+    }
+
+    .mom-configuracao,
+    .round-result {
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+
+    .mom-duelo {
+        grid-template-columns: 1fr;
+    }
+
+    .mom-carta {
+        min-height: 0;
+        padding: var(--spacing-md);
+    }
+
+    .mom-vs {
+        justify-self: center;
+        width: 44px;
+        height: 44px;
+        margin: -18px 0;
+        z-index: 1;
+    }
+
+    .mom-escolhas {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .mom-escolha {
+        flex: 1;
+    }
+
+    .final-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-next,
+    .btn-home {
+        justify-content: center;
+    }
+}
